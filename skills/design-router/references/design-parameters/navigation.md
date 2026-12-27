@@ -66,6 +66,7 @@ These are domain-level references that informed the synthesis; they do not estab
 
 ## Implementation detail
 
+- [Forms for pages and returning users](../../../design-explore/references/forms.md)
 - [Platform-specific navigation](../../../design-execute/references/native-platforms.md)
 
 [Return to the parameter index](../design-parameters.md).

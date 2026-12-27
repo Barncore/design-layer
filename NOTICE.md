@@ -28,6 +28,12 @@ The 0.4.0 craft expansion also adapts selected principles from these separately 
 
 Adaptations narrow the sources to the current brief, separate subjective advice from objective defects, and add Design Layer's own routing, evidence and feedback boundaries. Exact recorded revisions are in [sources.lock.json](sources.lock.json).
 
+## Interface Craft
+
+Design Layer 0.6.0 adapts selected ideas from [Interface Craft 2.5.1](https://github.com/Barncore/interface-craft/tree/48515d63ff468a34f5e6d6605b4879ae312b3c0d), a related Apache 2.0 project. We rewrote the guidance for Codex and made the interview, alternative readings, presentation and checks depend on the task. No Claude hooks, agents, scripts or images are included. See the [upstream notices](https://github.com/Barncore/interface-craft/blob/48515d63ff468a34f5e6d6605b4879ae312b3c0d/NOTICE.md).
+
+Beyond the shared influences above, the page and image questions draw on Nate Herk's scroll-craft, motion review on Elaya's AI Design Skills, and platform-specific checks on Expo's skills through Interface Craft. The accompanying [scroll-craft](licenses/nateherk-scroll-craft-MIT.txt), [Elaya](licenses/elayadesign-ai-design-skills-MIT.txt) and [Expo](licenses/expo-skills-MIT.txt) notices are retained alongside the [upstream notice](licenses/interface-craft-NOTICE.md).
+
 ## Bundled executable
 
 `runtime/impeccable/engine/` contains the unmodified `@impeccable/cli-windows-x64` package version `0.1.5`. The executable reports version `4.0.0`; those are different labels, both retained rather than reconciled by assumption. The package's [licence](runtime/impeccable/engine/LICENSE), metadata and file hashes are included. [Provenance](runtime/impeccable/provenance.json) records registry integrity and the exact executable hash. The launcher and finding adapter are Design Layer code.

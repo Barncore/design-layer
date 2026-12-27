@@ -16,7 +16,9 @@ Events record an explicit observation, decision, scope, confidence, provenance, 
 
 ## Variant fields
 
-When feedback comes from exploration, include `invariants`, `axis`, `selected`, and `rejected`. This lets later systems distinguish a preference for stronger contrast from a preference for an entirely different concept.
+For comparisons record the actual `invariants`, `axis` and `selected` element when known. Put only explicit rejections in `rejected`. Leave unspecified parts open. This lets later systems distinguish a preference for stronger contrast from a preference for an entirely different concept.
+
+The derived overlay shows the artifact, domain when supplied and what was held constant. Treat the reaction as evidence in that context. Only add a structured `signal` if the reaction actually supports it. A choice between bundled concepts rarely isolates a single preference.
 
 ## Corrections
 

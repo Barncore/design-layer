@@ -1,60 +1,26 @@
 ---
 name: design-explore
-description: Explore visible-artifact directions before implementation or create controlled variants for calibration. Use when the user asks for concepts, options, directions, alternatives, variants, experiments, or help choosing an aesthetic or interaction approach. Do not use for ordinary implementation of an already approved direction.
+description: Develop a design direction, suggest alternatives, identify an effect or compare variants of a visible artifact. Use for concepts and calibration before a choice, including quick text-only exploration.
 ---
 
 # Design Explore
 
-Apply the shared [creative philosophy](../design-router/references/creative-philosophy.md). Choose the exploration mode that resolves the uncertainty. Keep comparisons focused and make a recommendation; the user need not specify every design parameter.
+Give the user something concrete to react to. Match the medium to the decision. If they ask for a recommendation, make one and explain the decisive trade-off. Stay within the requested scope and fidelity.
 
-Read the current project brief (`DESIGN-BRIEF.md` or its established path) when present. For a website or app UI whose project intent has not yet been translated into a shared direction, use [intent-interview.md](../design-router/references/intent-interview.md). Continue from existing answers; a focused comparison within an established direction does not need another interview.
+## If the idea is open
 
-For the visual interpretation that opens round three of the intent interview, use [visual-understanding.md](../design-router/references/visual-understanding.md). Its purpose is to check the understanding behind a direction before treating a concept as a build target.
+Start with the project's own details and any existing brief. If discovery would change the direction, draw on the [intent interview](../design-router/references/intent-interview.md). Use [creative philosophy](../design-router/references/creative-philosophy.md) to try different readings. Which detail would be a shame to lose? What if the ordinary version and its obvious opposite both miss it?
 
-When broadening web or app ideas, consult [component-repertoire.md](references/component-repertoire.md) for component and effect families and optional reference catalogues. When experimental interaction, spatial or material behaviour, or expressive motion could define the experience, read [expressive-interaction.md](references/expressive-interaction.md) while developing the concept; the user need not name a technique first.
+For a new surface consider [how people enter, move and finish](references/forms.md). For an app look at [where effort goes](../design-router/references/ux-decisions.md). When the idea needs graphic force or atmosphere, try [visual relationships](references/visual-language.md) or [expressive interaction](references/expressive-interaction.md). Open the relevant parts of the [design parameter field guide](../design-router/references/design-parameters.md) as the decision takes shape. Follow a promising association beyond the examples.
 
-Before developing or calibrating a direction, use the [design parameter field guide](../design-router/references/design-parameters.md) to choose the dimensions that matter to this brief. Load their domain references and combine choices into the concept or comparison; use project-specific reasons rather than a recurring aesthetic recipe.
+**For genuinely different concepts, give an overlooked part of the brief the lead in an alternative.** A spotlight on one item and a browser for many can be two views of the same concept. Try setting the most obvious material aside for a moment. What relationship, ritual or quieter asset could sustain a whole experience by itself? Give that reading as much invention as the natural one. If it works, let the user see it.
 
-## Mode A: concept exploration
+When ideas keep converging or you want a surprising angle, try drawing two prompts from the fieldbook. Run `node "<design-explore-skill-dir>/scripts/draw.mjs"` with the absolute path to [the helper](scripts/draw.mjs), or open an unexpected domain by hand. What could either prompt do with the least obvious part of this brief? Follow a promising connection into the actual layout or behaviour. Drop a forced connection. The draw chooses what to consider, never what to ship. Skip it for settled work and controlled comparisons.
 
-Use when the direction itself is unsettled. Develop a strong direction and add contrasting concepts when they help resolve a real choice or the user requests alternatives. Concepts should differ in underlying visual and interaction logic, not just color.
+Make the difference perceptible. What fills the first frame, what can the person do and how does the world respond? Show enough of the visual language to imagine the result. Hold the audience, required content and constraints steady. Keep the number requested. When one answer is wanted, show the strongest direction. Judge fit, distinctiveness and feasibility separately. Flag any dependency that could change the choice, especially a missing asset or unproven behaviour.
 
-For each concept define:
+## If the idea is settled
 
-- thesis and emotional register
-- subject-grounded visual language
-- hierarchy and spatial model
-- typography and palette roles
-- signature idea
-- motion posture
-- strongest upside, largest risk, and likely dealbreaker
+For calibration, vary the disputed relationship while holding the rest steady. Name the perceptible difference and any unavoidable coupling. If asked to combine favourites, carry the selected qualities into a coherent whole. The [comparison guide](references/variant-protocol.md) covers fair renders and working variants.
 
-Hold the product job, audience, content requirements, accessibility floor, and technical constraints invariant. Recommend one concept only when the evidence supports it; otherwise name the decision that remains.
-
-## Mode B: controlled calibration
-
-Use when one direction exists but one named axis needs tuning. Use as many variants as the comparison needs, on that axis only. State the invariants before presenting them.
-
-Good axes include density, contrast, expressive intensity, spatial depth, information emphasis, motion energy, or copy register. Bad axes are vague bundles such as "make it nicer."
-
-Label variants by meaningful position, for example `quiet / balanced / vivid`, not `A / B / C` alone. Keep all non-axis variables fixed as tightly as the medium allows.
-
-Read [variant-protocol.md](references/variant-protocol.md) for comparison and optional full-size interactive prototypes. For motion axes or translating a described effect into a technique, read [motion-language.md](references/motion-language.md).
-
-For either exploration mode, use the live-comparison guidance in [variant-protocol.md](references/variant-protocol.md) when behaviour or realistic scale is the uncertainty.
-
-## Evaluation
-
-Evaluate every option against the same compact rubric:
-
-- product fit
-- clarity and usability
-- distinctiveness without costume
-- taste fit, with evidence source named
-- implementation cost and risk
-
-Do not average away a hard failure. A concept that violates accessibility or the brief is not a daring option; it is just broken in a nicer hat.
-
-## Output
-
-Present the recommended direction and the reasoning that matters to the brief. When comparing options, name their differences and invariants. Build requested comparisons to equivalent fidelity so presentation quality does not predetermine the choice.
+For a described effect or where movement might help, see [motion language](references/motion-language.md). For a concrete reference see [component and effect collections](references/component-repertoire.md). A lookup ends with the useful answer.

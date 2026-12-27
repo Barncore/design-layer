@@ -58,6 +58,7 @@ These are domain-level references that informed the synthesis; they do not estab
 
 ## Implementation detail
 
+- [Art direction across a series](../../../design-execute/references/image-sets.md)
 - [Preserving image and composition relationships](../../../design-execute/references/concept-fidelity.md)
 
 [Return to the parameter index](../design-parameters.md).

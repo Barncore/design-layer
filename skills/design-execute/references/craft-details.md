@@ -8,6 +8,12 @@ Choose type by its behaviour in this content: x-height, width, aperture, contras
 
 Optical size, grade, width and weight are different controls in variable fonts. Optical size can change detail for a reading size; grade can alter darkness with less reflow where the font supports it. Use available axes for a reason. Inspect punctuation, icon centres and curved edges optically rather than trusting bounding boxes. Preserve the intended line breaks without hard-coding a fragile desktop layout.
 
+### Set the awkward line
+
+Try an actual heading, a busy control and a row of easily confused values before judging a type choice. Compare the inner shapes of similar glyphs, the colour of a paragraph, the rag and the space around punctuation. A wider face changes the layout as well as the voice. A change of weight on selection may shift the next target. Inspect the selected state, fallback and swap, and any script the chosen face doesn't cover.
+
+Fit by meaning. If two files differ only at the end, preserve the suffix or wrap. If values need exact comparison, make room for the sign, unit and precision. A clipped preview needs a route to the full value. Don't make the only difference between two actions disappear under an ellipsis.
+
 ## Space and composition
 
 Spacing expresses relationships. Distinguish gaps within a unit, between units and between sections. One repeated gap everywhere weakens grouping. Choose density by region and task; a compact information area can sit inside a spacious composition. Consider whether alignment, proximity or a rule can group content before adding a container.

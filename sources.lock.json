@@ -97,7 +97,19 @@
       "parameterCount": 86,
       "sourceCount": 44,
       "manifest": "skills/design-router/references/design-parameters/manifest.json"
+    },
+    {
+      "name": "interface-craft",
+      "repository": "https://github.com/Barncore/interface-craft",
+      "commit": "48515d63ff468a34f5e6d6605b4879ae312b3c0d",
+      "packageVersion": "2.5.1",
+      "license": "Apache-2.0",
+      "mode": "selected-principles-adapted",
+      "reviewedPaths": [
+        "skills/route", "skills/intent-interview", "skills/explore", "skills/build/references",
+        "skills/animation-vocabulary", "skills/verify", "agents/seed-judge.md", "agents/craft-reviewer.md"
+      ]
     }
   ],
-  "updatedAt": "2026-10-04"
+  "updatedAt": "2026-12-27"
 }

@@ -11,7 +11,7 @@
 | `.design-layer/events.jsonl` | Explicit user reactions and corrections | Appended when feedback recording is authorized |
 | `.design-layer/project-overlay.md` | Derived project preference guidance | Rebuildable; ranks below `DESIGN.md` |
 
-Existing context is reused. Reading and resolving context create no files. Design discovery includes maintaining its brief unless writes are prohibited. The optional initializer creates missing files only with `--write` and preserves existing files.
+Existing context is reused. Reading and resolving context create no files. Ongoing project discovery includes maintaining its brief unless writes are prohibited. Quick lookups, advice and one-off concepts can stay in conversation. The optional initializer creates missing files only with `--write` and preserves existing files.
 
 Review-only work does not authorize source edits or automatic feedback records. The optional detector runner does create its requested report directory and reports; invoke it only when those output writes are within the task's scope.
 

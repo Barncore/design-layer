@@ -66,6 +66,8 @@ These are domain-level references that informed the synthesis; they do not estab
 
 ## Implementation detail
 
+- [Effort, decisions and recovery](../ux-decisions.md)
+- [Words and feedback](../../../design-execute/references/interface-copy.md)
 - [Gesture mechanics](../../../design-execute/references/direct-manipulation.md)
 - [Lifecycle, sound and related details](../../../design-execute/references/interaction-craft.md)
 

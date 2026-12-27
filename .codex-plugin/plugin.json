@@ -1,7 +1,7 @@
 {
   "name": "design-layer",
-  "version": "0.5.0",
-  "description": "A project-led design workflow for Codex: discover intent, explore directions, build, review and learn from explicit feedback.",
+  "version": "0.6.0",
+  "description": "A UI/UX fieldbook for Codex. Explore original directions, refine interactions, build and review designs in context.",
   "license": "Apache-2.0",
   "keywords": [
     "design",
@@ -14,12 +14,12 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Design Layer",
-    "shortDescription": "From project intent to distinctive, usable design",
-    "longDescription": "Eight focused skills connect project discovery, visual interpretation, implementation, objective checks, aesthetic critique and explicit feedback. Optional personal preferences remain external.",
+    "shortDescription": "A fieldbook for distinctive interfaces and better UX",
+    "longDescription": "Eight skills share 86 design dimensions, visual references and practical guides to how interfaces look, feel and work. Use a single reference, explore a direction or carry an idea through implementation and review.",
     "category": "Productivity",
     "capabilities": [
       "skills"
     ],
-    "defaultPrompt": "Use $design-router to interpret this visible-artifact task, load the right design context, and route it to the smallest suitable specialist."
+    "defaultPrompt": "Use $design-router to find the most promising design choices for this interface and show what they would change."
   }
 }

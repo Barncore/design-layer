@@ -6,7 +6,9 @@ Design Layer coordinates decisions across a design task. Its skills are instruct
 
 `design-router` identifies the task and reads only relevant context. Project facts and explicit instructions outrank broad preference evidence. Its resolver reports which files exist without creating them.
 
-A new website or app direction can enter the intent interview. The user describes the project from knowledge they already have. The agent infers possible design consequences, asks questions that distinguish competing interpretations, and produces a visual expression of its current understanding. An evolving brief records the result of that discussion.
+A lookup can end inside the router. For project work, the router links directly to all seven specialists so a host that lists just the implicit skills can still reach the others. Resolve package paths from the installed skill. Use the nearest relevant project root for project material. Existing context carries into follow-ups.
+
+Discovery can be one consequential question or a deeper [interview](../skills/design-router/references/intent-interview.md). A concrete episode can reveal a tension that changes the design. A visual study can check that reading. The approved part of a direction travels into implementation. A request for alternatives or a narrow fix can go straight to its skill.
 
 `design-explore` can develop concepts or vary a single aspect of an established direction. Comparable fidelity matters: a polished option should not win merely because its alternative was presented poorly. The agent recommends based on the brief and the remaining uncertainty.
 
@@ -55,3 +57,18 @@ See [configuration](configuration.md) for exact file locations and [validation](
 The canonical installed content is `skills/design-router/references/design-parameters.md` plus its `design-parameters/` domain files and source guide. Edit the relevant domain's alternatives, mechanism and brief-led decision guidance together. Keep stable parameter IDs and update `manifest.json` deliberately when catalogue structure changes; the original 86 IDs are the integration baseline. The source hash records provenance, not a file that must exist on an installer's machine.
 
 `scripts/check-design-parameters.mjs` is called by the ordinary package check. It checks IDs, required content fields, source anchors, the index's domain links and the four skill entrypoint routes. The regression tests deliberately remove a parameter and disconnect execution to ensure those failures are caught. These checks preserve availability and completeness; they do not judge the quality of creative choices.
+
+## Maintaining the fieldbook
+
+The question index and domain list share one file, [design-parameters.md](../skills/design-router/references/design-parameters.md). Put a new decision where it will be used, link it there and index it when several skills can use it. Preserve the distinction between a design possibility, an implementation technique and a verified requirement. Keep the short lookups short. The [lineage notes](lineage.md) explain why the two related plugins share one catalogue here.
+
+For a creative prompt, run either command from the package root with Node.js 22 or later.
+
+```text
+node skills/design-explore/scripts/draw.mjs
+node skills/design-explore/scripts/draw.mjs spacing-02 interaction-03
+```
+
+Without arguments the helper samples two different domains and one entry from each. Pass one or two existing IDs to retrieve those exact entries. It reads the local manifest and Markdown only. No project data, profile, network or persistent state is involved. If a draw fails, use the index directly and check that the domain headings still match the manifest. The helper is optional and a selection has no authority over the design.
+
+After editing, run the [package and regression checks](validation.md). They cover reachability, including the seven specialist links, plus lookup, feedback and detector behaviour. To assess a creative change, examine the actual work on the same brief across versions. Inspect what the reader opened and whether structure, interactions and finish changed in a way that suited the brief. A valid link proves only that a destination exists.

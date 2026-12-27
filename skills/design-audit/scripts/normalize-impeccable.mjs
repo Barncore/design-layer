@@ -44,8 +44,8 @@ const overrides = config?.audit?.impeccable?.overrides || {};
 
 function defaultDisposition(finding) {
   const id = String(finding.antipattern || finding.id || 'unknown');
-  if (finding.advisory === true) return {disposition: 'warn', candidateHardGate: false};
   if (protectedFailRules.has(id)) return {disposition: 'warn', candidateHardGate: true};
+  if (finding.advisory === true) return {disposition: 'warn', candidateHardGate: false};
   if (warningRules.has(id)) return {disposition: 'warn', candidateHardGate: false};
   if (critiqueRules.has(id)) return {disposition: 'critique', candidateHardGate: false};
   return {disposition: 'warn', candidateHardGate: false};

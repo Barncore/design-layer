@@ -82,6 +82,7 @@ These are domain-level references that informed the synthesis; they do not estab
 
 ## Implementation detail
 
+- [Borrowing a visual relationship](../../../design-explore/references/visual-language.md)
 - [Fine composition and optical craft](../../../design-execute/references/craft-details.md)
 
 [Return to the parameter index](../design-parameters.md).

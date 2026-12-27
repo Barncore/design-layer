@@ -48,9 +48,11 @@ if (!active.length) {
   for (const key of [...groups.keys()].sort()) {
     lines.push(`## ${safe(key)}`, '');
     for (const event of groups.get(key).slice(-12)) {
+      const context = [event.artifactId, event.domain].filter(Boolean).map(safe).join(' / ');
+      const held = event.invariants?.length ? ` Held constant: ${event.invariants.map(safe).join(', ')}.` : '';
       const choice = event.selected ? ` Selected: ${safe(event.selected)}.` : '';
       const rejected = event.rejected?.length ? ` Rejected: ${event.rejected.map(safe).join(', ')}.` : '';
-      lines.push(`- **${event.eventType}** (${event.scope}, confidence ${Number(event.confidence).toFixed(2)}): ${safe(event.decision)}${choice}${rejected}`);
+      lines.push(`- **${event.eventType}** (${context}, ${event.scope}, confidence ${Number(event.confidence).toFixed(2)}): ${safe(event.decision)}${choice}${rejected}${held}`);
       lines.push(`  Evidence: ${safe(event.evidence)} - \`${event.eventId}\``);
     }
     lines.push('');

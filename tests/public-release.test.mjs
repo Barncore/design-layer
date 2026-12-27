@@ -185,3 +185,54 @@ test('field guide check rejects a complete catalogue disconnected from execution
     'design parameter field guide'));
   assert.throws(() => checkDesignParameters(isolated), /Missing field-guide route from design-execute/);
 });
+
+test('a specialist present on disk but missing from the router is detected', t => {
+  const isolated = guideSandbox(t);
+  const file = path.join(isolated,'skills/design-router/SKILL.md');
+  fs.writeFileSync(file,fs.readFileSync(file,'utf8').replaceAll('../design-feedback/SKILL.md','../design-live/SKILL.md'));
+  assert.throws(() => checkDesignParameters(isolated), /Missing specialist route: design-feedback/);
+});
+
+test('an existing reference disconnected from the fieldbook is detected', t => {
+  const isolated = guideSandbox(t);
+  const file = path.join(isolated,'skills/design-router/references/design-parameters.md');
+  fs.writeFileSync(file,fs.readFileSync(file,'utf8').replaceAll('ux-decisions.md','lanes.md'));
+  assert.throws(() => checkDesignParameters(isolated), /Missing fieldbook reference: .*ux-decisions/);
+});
+
+test('a draw reads two distinct domains, can be replayed and leaves the project alone', t => {
+  const s = sandbox(t);
+  const script = 'skills/design-explore/scripts/draw.mjs';
+  const result = run(script, [], s);
+  assert.equal(result.status, 0, result.stderr);
+  const ids = [...result.stdout.matchAll(/^## ([a-z]+-\d+):/gm)].map(m => m[1]);
+  assert.equal(ids.length, 2);
+  assert.notEqual(ids[0].split('-')[0],ids[1].split('-')[0]);
+  assert.equal(run(script, ids, s).stdout, result.stdout);
+  const last = run(script, ['generative-06','typography-10'], s);
+  assert.equal(last.status,0);
+  assert.equal(last.stdout.match(/\*\*Apply to the brief:/g).length,2);
+  assert.equal(last.stdout.match(/^## /gm).length,2);
+  assert.notEqual(run(script,['absent-00'],s).status,0);
+  assert.deepEqual(fs.readdirSync(s.project),[]);
+});
+
+test('the overlay keeps the context of a narrow preference', t => {
+  const s = sandbox(t);
+  const e = {...event('example-id-101'),scope:'artifact',artifactId:'archive/results',
+    domain:'catalogue',invariants:['same title sizes','same image crops']};
+  json(feedback+'append-event.mjs',['--root',s.project,'--event',eventFile(s,e)],s);
+  const result = json(feedback+'build-overlay.mjs',['--root',s.project],s);
+  const text = fs.readFileSync(result.overlay,'utf8');
+  for (const field of [e.artifactId,e.domain,...e.invariants]) assert.ok(text.includes(field));
+});
+
+test('an advisory flag cannot let project settings suppress contrast verification', t => {
+  const s = sandbox(t);
+  const input = eventFile(s,[{antipattern:'low-contrast',advisory:true}],'advisory.json');
+  const report = json(audit,['--input',input,'--config',fixture('audit-protected-override.json')],s);
+  assert.equal(report.findings[0].disposition,'warn');
+  assert.equal(report.findings[0].requiresVerification,true);
+  assert.equal(report.findings[0].candidateHardGate,true);
+  assert.ok(report.adapterWarnings.some(w=>w.type==='rejected-protected-override'));
+});

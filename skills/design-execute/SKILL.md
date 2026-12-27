@@ -1,44 +1,27 @@
 ---
 name: design-execute
-description: Build or materially revise a visible artifact from an approved or sufficiently clear direction. Use for implementation of web UI, product screens, dashboards, documents, presentations, visualizations, motion, or other designed outputs. Do not use when the user primarily wants multiple concepts, read-only critique, or an audit.
+description: Build or refine a visible artifact, from a focused UI fix to a new design. Use for implementation, including responsive behaviour, interaction, motion and polish. For concepts alone or read-only review, use the corresponding specialist.
 ---
 
 # Design Execute
 
-Implement the brief as a design engineer, preserving the project's system and the user's actual constraints. For creative choices, apply the shared [creative philosophy](../design-router/references/creative-philosophy.md).
+Build the thing the user asked for. Inspect the current artifact, real content, relevant project brief and approved system. Reuse the parts that already work. A scoped fix inherits its surroundings. If the user selected a particular relationship from a reference, preserve [what they selected](references/concept-fidelity.md).
 
-## Workflow
+**When creating a direction as you build**, use [creative approaches](../design-router/references/creative-philosophy.md) and the [design parameter field guide](../design-router/references/design-parameters.md) while structural choices are still open. If the first idea feels interchangeable, try the [optional fieldbook draw in Design Explore](../design-explore/SKILL.md). Let the idea reach the places people actually use. A concept about comparing changes might keep the same reference in view across filtering, selection and return. If the premise needs the user, draw on [discovery](../design-router/references/intent-interview.md). Continue on delegated decisions.
 
-1. Read the routed brief and the current project brief (`DESIGN-BRIEF.md` or its established path), plus applicable `PRODUCT.md`, `DESIGN.md`, project overlay, and taste evidence. For a website or app UI whose creative direction still needs developing, use [intent-interview.md](../design-router/references/intent-interview.md) before implementation. Continue from existing answers.
-2. Inspect the artifact and its existing design system before changing it. Reuse established tokens, components, conventions, and content structure unless the brief explicitly replaces them.
-3. When choosing or refining visual or interaction relationships, consult the relevant domains of the [design parameter field guide](../design-router/references/design-parameters.md). Carry the chosen relationships and their reasons into the implementation and visual review. A scoped fix within an established direction does not require a catalogue-wide redesign. For substantial creative work, state a compact design thesis connecting the subject, audience, purpose and visual logic. Let distinctive choices express the project's character and intended experience.
-4. Plan the smallest coherent change. Match execution complexity to the vision: expressive work needs enough craft; minimal work needs exact spacing, type, rhythm, and states.
-5. Implement fully, including responsive behavior, keyboard operation, visible focus, meaningful states, readable contrast, reduced-motion behavior, and real content where available.
-6. Inspect the result visually when the environment permits. Test relevant states and viewports, then fix the defects you can observe.
-7. Run `$design-audit`. Use `$design-critique` only when judgment beyond gates is useful.
+**When an idea depends on something uncertain**, try that part at working scale early. The tell might be how a real title wraps, how far a thumb travels, how colour behaves over changing footage or what happens when someone reverses a drag. Use the current stack where it fits. Don't install optional tools implicitly.
 
-Read [frontend-mechanics.md](references/frontend-mechanics.md) for frontend work and [motion-mechanics.md](references/motion-mechanics.md) whenever motion is introduced or changed.
+## Open at the decision
 
-Load additional references only when relevant:
+- Structure, actions and speed → [UX trade-offs](../design-router/references/ux-decisions.md), [forms](../design-explore/references/forms.md), [interface copy](references/interface-copy.md).
+- Web layout or platform behaviour → [frontend mechanics](references/frontend-mechanics.md), [native platforms](references/native-platforms.md).
+- Visual voice and finish → [visual relationships](../design-explore/references/visual-language.md), [type and optical detail](references/craft-details.md), [colour systems](references/color-systems.md), [image sets](references/image-sets.md).
+- Movement → [motion mechanics](references/motion-mechanics.md), [gesture physics](references/direct-manipulation.md), [measurement, lifecycle, sound and loading](references/interaction-craft.md).
+- Experimental surfaces → [expressive interaction and rendering](../design-explore/references/expressive-interaction.md) or [component and effect references](../design-explore/references/component-repertoire.md).
+- An existing design needs a shift → [interpret the reaction](references/transformations.md).
 
-- [expressive-interaction.md](../design-explore/references/expressive-interaction.md) when implementing a defining spatial, material or experimental interaction, including shader and 3D effects.
-- [concept-fidelity.md](references/concept-fidelity.md) to implement an approved visual concept without losing its defining relationships.
-- [component-repertoire.md](../design-explore/references/component-repertoire.md) when a component or effect reference would help realise the brief.
-- [transformations.md](references/transformations.md) to interpret feedback such as bolder, quieter or more distinctive.
-- [craft-details.md](references/craft-details.md) for fine type, spacing, colour, material and interaction decisions.
-- [color-systems.md](references/color-systems.md) when authoring palette scales, semantic colour roles or themes.
-- [direct-manipulation.md](references/direct-manipulation.md) for drag, swipe, snapping and interruptible gesture-driven motion.
-- [interaction-craft.md](references/interaction-craft.md) for measured containers, exit lifecycles, shared-element identity, optional sound, prefetching or icon morphs.
-- [native-platforms.md](references/native-platforms.md) for iOS, iPadOS or Android work.
+## Check it in use
 
-## Decision rules
+Inspect the rendered result at relevant sizes and exercise the changed path, including return or recovery. Apply the relevant [audit checks](../design-audit/SKILL.md) and [stress cases](../design-audit/references/stress-cases.md). Fix confirmed defects in scope and repeat the failed step. For creative work compare what actually draws attention, responds and stays memorable with the intended experience. Use [critique](../design-critique/SKILL.md) when a closer reading would help.
 
-- Typography, layout, structure, color, motion, and copy must encode something true about the product or content.
-- Do not default to familiar AI design tropes unless the brief genuinely calls for them.
-- Taste is a tiebreaker, not a mandate. Contextual taste beats global taste; both lose to explicit instructions and project truth.
-- Never install a library when the existing stack or platform primitives can do the job well.
-- Never invent evidence that visual QA occurred. State what was and was not rendered or exercised.
-
-## Handoff
-
-Lead with what is now built. List the important files changed, the core design decision, validation performed, and any remaining risk. Keep design autobiography out of it.
+Deliver the result, key choices and checks. Be clear about what wasn't rendered, exercised or measured. A small fix can have a short handoff.

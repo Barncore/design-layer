@@ -4,7 +4,7 @@ The adapter consumes the JSON array from `impeccable detect --json`. It does not
 
 Default disposition:
 
-- detector findings marked `advisory` -> `warn`
+- detector findings marked `advisory` -> `warn`, with protection retained for the candidates below
 - known accessibility and interaction correctness rules -> `warn` plus `candidateHardGate: true`; verify, then promote to audit `fail` if confirmed
 - known stylistic AI-trope rules -> `critique`
 - unknown error-severity rules -> `warn` plus an adapter warning until classified

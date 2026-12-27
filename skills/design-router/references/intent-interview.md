@@ -1,39 +1,21 @@
-# Project intent interview
+# Finding the project inside the brief
 
-Use this when establishing the creative direction for a website or app UI. Assume the user has a developed vision for the project, product or brand, even when its visual expression is undecided. Read the existing brief, project material and conversation first. Carry forward established answers; scoped edits and approved directions do not need a fresh interview.
+Use this when the user wants to develop a direction with you, or an important premise is still open. Read their material and carry forward their answers. For a focused gap ask the question that changes the decision. For a request to invent, recommend or proceed on assumptions, use the available material and make consequential assumptions visible. Keep a quick question quick.
 
-Ask about things the user can answer from that vision: what the project is trying to achieve, whom it serves, how people will encounter or use it, what distinguishes its approach, and how visitors should feel. Look for reasons and revealing details from which you can infer design choices. The user supplies knowledge of the project; you own the creative translation. Avoid asking them to invent a visual identity or prescribe a design they have not seen. Choose questions from the project rather than a fixed questionnaire.
+## A deeper interview
 
-Use three rounds as the normal shape for developing a new creative direction: discovery, refined discovery, then visual interpretation and resolution. Aim for 3–7 focused questions per round, with one main thing to answer in each. The range supports depth without turning the interview into homework. Do not manufacture questions to reach it, hide several questions inside one, or repeat supplied information. The visual discussion can be shorter when little remains. Continue from equivalent discovery and feedback already completed, and respect an explicit request to skip or shorten the interview.
+For open-ended discovery, you can work in three rounds. Move on when the work has enough definition. A few related questions can work well together. Let each ask for one thing. A sparse request may need only an invitation to describe the project in the user's own words.
 
-## Round one: divergent discovery
+**Discover a real moment.** What prompted the last visit? What was in someone's hands? Where did they hesitate, improvise or bring someone else in? What would regulars miss if this vanished? What did the founder insist on keeping when it would have been easier to cut it? Pick a promising thread and put it in this project's language. Questions about convictions and delight can open as much territory as questions about friction.
 
-Discover both the project's practical purpose and the material that could make its expression distinctive. Explore the audience's circumstances, the project's ambitions and beliefs, its particular approach, meaningful stories, tensions and intended experience. Follow interesting details that could generate creative possibilities, even when the basic requirements are clear. Resolving uncertainty is one reason to ask a question; opening a promising line of thought is another.
+**Explore where interpretations disagree.** Take the user's phrase back to a particular episode. “We want it to feel personal” could imply being recognised, having unusual control, or seeing the maker's hand. “When that regular came back on Friday, what did you already know to do for them?” leaves room for an unexpected answer. Look for a boundary, a counterexample or a conflict between two good aims. If nobody has used the product yet, ask about a prototype, a substitute or an intended scene. Keep imagined behaviour provisional.
 
-Digest the answers together. Consider how the underlying priorities and distinctive qualities could influence hierarchy, composition, typography, imagery, colour, interaction, vibe and motion. An individual adjective does not determine a visual treatment. Use the relevant domains of the [design parameter field guide](design-parameters.md) to develop that creative translation internally; keep interview questions about the project rather than asking the user to specify parameter settings.
+Use the [creative approaches](creative-philosophy.md) and [fieldbook](design-parameters.md) to turn what you hear into possibilities. A habitual aesthetic preference can help judge an idea later. Let the project suggest its own possibilities first.
 
-Develop three promising interpretations internally. They should offer meaningfully different readings of the intended experience, rather than cosmetic variations on one idea. Treat them as provisional possibilities, not a closed menu. There is no need to present them to the user at this point.
+**Make the reading tangible.** For visual discovery use a [visual interpretation](visual-understanding.md) when it will clarify the choice. Contrast genuinely different readings if several deserve a hearing. A working fragment can reveal more about a gesture, a short walkthrough more about a flow. Respect requests for text or no images. Ask what rings true, what misrepresents the project, what to borrow across versions and what every version missed. Fragments can combine into a direction nobody proposed.
 
-## Round two: inference and refined discovery
+## Close the loop
 
-Ask questions whose answers help distinguish, deepen or challenge those interpretations. Keep the questions grounded in the project so the user can answer from their knowledge, without having to choose a design prematurely. Explore what would change the interpretation, what an attractive idea might misunderstand, and whether a more interesting direction is emerging. Seek evidence against your current favourite as well as support for it. Let the answers replace the initial possibilities when warranted.
+Reflect the emerging direction in concrete terms. What should someone notice or be able to do? Which relationships make that happen? What is still a guess? A short explanation can be enough. Follow the user's choice to build, explore further or keep discussing. When the choice was delegated, continue within scope.
 
-This round should still create possibilities. Do not turn it into confirmation of one preferred direction or a disguised choice between three predetermined styles. Share a concise understanding check if useful, while leaving room for the answers to change your interpretation.
-
-## Round three: visual interpretation and resolution
-
-After digesting round-two answers, open this round with an image using [visual-understanding.md](visual-understanding.md). Show the strongest current interpretation and briefly explain the consequential connections between the brief and what the image expresses. If two materially different readings remain plausible, a focused visual comparison can help clarify the choice. Respect requests to skip images and use the fallback guidance when image generation is unavailable.
-
-Use the image to make subjective reactions easier to express. Ask focused questions that reveal what feels appropriate or misplaced, catch mistaken assumptions, and resolve choices that could materially change the experience. The user now has something concrete to react to. Let unexpected feedback reopen discovery when it changes the intent.
-
-The image expresses your understanding; it is not a final website specification. Agreement with the intended experience does not approve every pictured layout, colour, typeface or component. Carry confirmed intent into design and keep incidental visual choices open unless the user selects them.
-
-At the close, ask whether the user wants to start building, continue with another round of questions, or see a revised or alternative image. Recommend the useful next step and explain any consequential uncertainty. Infer whether another image should apply corrections or explore a different interpretation from the feedback; clarify that distinction only when needed. Let the user's answer determine how to continue. Do not cut useful discovery merely to save tokens; establishing direction can prevent substantial rework.
-
-## Keep an evolving brief
-
-Reuse the established project brief; otherwise maintain `DESIGN-BRIEF.md` at the project root. Update it after each answered round and later corrections. Keep the current intent, audience, priorities, desired experience, constraints, interpretations and open choices clear. Preserve the reasons and revealing examples behind decisions. Distinguish confirmed intent from provisional inference and mark replaced interpretations as superseded.
-
-Record image locations, their role, and what the user confirmed or corrected. The brief must not turn a positive reaction into approval of incidental details or silently override project decisions. Keep one concise current account, with links to supporting material rather than a transcript or a record of internal deliberation. If the task explicitly forbids file writes, maintain the brief in the conversation.
-
-Before building, check that the brief reflects the latest answers and visual feedback. Carry its location into the design handoff and read it when continuing work. Refine the direction through concrete design and the user's reactions.
+For ongoing project discovery maintain the established brief or `DESIGN-BRIEF.md` at the product root. Update it after answered rounds and corrections. Preserve confirmed intent, revealing details, audience, constraints, consequential choices and reasons. Distinguish provisional ideas from decisions, link relevant visual material with its role, and retire superseded decisions. Keep the current brief concise enough for the next builder. For advice, a one-off concept, a read-only request or no project workspace, carry the understanding in conversation. Before a build, reconcile the latest response with any saved brief.

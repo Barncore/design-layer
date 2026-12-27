@@ -9,7 +9,7 @@ node <plugin>/runtime/impeccable/run.mjs --root <project> live-poll
 
 ## Prepare
 
-Inspect the local entry point, dev command, current changes and existing `PRODUCT.md` / `DESIGN.md`. Reuse useful context; create only minimal missing context when needed for this editing task. The live tool needs `.impeccable/live/config.json` identifying actual entry files, insertion point and comment syntax. Use the tool's diagnostics and inspected framework structure to configure it; do not guess a framework entry path. Check CSP without weakening it. A plain HTML configuration can name `index.html`, use `insertBefore: "</html>"`, `commentSyntax: "html"`, and record `cspChecked: true` only after inspection.
+Inspect the local entry point, dev command, current changes and existing `PRODUCT.md` / `DESIGN.md`. Reuse existing project context. Limit setup writes to the live tool and the authorised task. The live tool needs `.impeccable/live/config.json` identifying actual entry files, insertion point and comment syntax. Use the tool's diagnostics and inspected framework structure to configure it; do not guess a framework entry path. Check CSP without weakening it. A plain HTML configuration can name `index.html`, use `insertBefore: "</html>"`, `commentSyntax: "html"`, and record `cspChecked: true` only after inspection.
 
 Before injection or scaffolding, save the exact current bytes of the files the session can touch and record their paths. A git commit alone does not preserve uncommitted work. Keep the snapshot outside the application's served directory. Avoid minified/generated source. First exercise an unfamiliar framework adapter in a disposable copy.
 

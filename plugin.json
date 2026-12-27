@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "design-layer",
-  "version": "0.5.0",
-  "description": "A project-led design workflow for Codex: discover intent, explore directions, build, review and learn from explicit feedback.",
+  "version": "0.6.0",
+  "description": "A UI/UX fieldbook for Codex. Explore original directions, refine interactions, build and review designs in context.",
   "repository": "https://github.com/Barncore/design-layer",
   "license": "Apache-2.0",
   "keywords": [

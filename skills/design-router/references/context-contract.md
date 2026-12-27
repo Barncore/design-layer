@@ -25,4 +25,4 @@ The overlay ranks below `DESIGN.md`. It is rebuilt from events and may be delete
 
 ## Write boundary
 
-Resolving and reading context must be side-effect free. Requested design discovery includes maintaining its evolving brief under [intent-interview.md](intent-interview.md), unless the task explicitly forbids writes. Other project files require authorization for setup or implementation. Review, audit, and critique requests do not authorize creation.
+Resolving and reading context must be side-effect free. Ongoing project discovery includes maintaining its evolving brief under [intent-interview.md](intent-interview.md), unless the task explicitly forbids writes. Other project files require authorization for setup or implementation. A lookup, one-off suggestion, review, audit or critique does not authorise creating files. Recording feedback requires its own scope.

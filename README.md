@@ -1,24 +1,19 @@
 # Design Layer
 
-**A project-led design workflow for Codex, from understanding the brief to inspecting the finished work.**
+**A UI/UX fieldbook for Codex.** Open it at the decision in front of you, whether that's the character of a whole site or the moment a filter loses your place.
 
-Design Layer is a plugin with eight focused skills for designing and refining visible artifacts. Its central idea is that the user understands their project, while the agent should take responsibility for translating that understanding into creative choices.
+A collection of objects might be a visual index, a sequence of encounters or a way to compare the smallest differences. Each possibility changes what fills the first screen, how someone moves around and what survives a narrow window. Design Layer gives the model material for making those choices. You can ask for a finished result without having to specify the typography, mechanics or style first.
 
-Instead of asking someone to prescribe spacing, fonts and effects before they have seen anything, it helps the agent discover the project's purpose, audience and character, consider different interpretations, and make a direction concrete enough to discuss. Those decisions then carry into implementation, technical checks, aesthetic critique and explicit feedback.
+## Dip into the fieldbook
 
-The intended result is distinctive work suited to its brief, with fewer late corrections caused by misunderstood intent. This is a workflow designed toward that outcome, not a measured guarantee of better design.
+- [Start with a question](skills/design-router/references/design-parameters.md) or browse all 86 design dimensions and [44 original references](skills/design-router/references/design-parameters/sources.md).
+- [Read the brief another way](skills/design-router/references/creative-philosophy.md), explore [the shape of the experience](skills/design-explore/references/forms.md) or borrow a [visual relationship](skills/design-explore/references/visual-language.md) from another discipline.
+- Look at [where effort goes](skills/design-router/references/ux-decisions.md), [how words change behaviour](skills/design-execute/references/interface-copy.md) or [what an effect is called](skills/design-explore/references/motion-language.md).
+- Carry a [chosen idea](skills/design-execute/references/concept-fidelity.md) through [a series of images](skills/design-execute/references/image-sets.md), awkward data and [interruptions](skills/design-audit/references/stress-cases.md).
 
-## What changes when you use it
+For a surprise, ask Design Explore to draw two prompts from the fieldbook. Only the prompts are random. The design still answers to the project. A specific brief, a conventional interface or an existing design system can be exactly right.
 
-- **Discovery gathers creative material.** Questions explore the product or brand as well as missing requirements. The agent considers different readings before settling on a direction.
-- **The brief stays alive.** Confirmed intent, provisional interpretations, reasons and open choices live in one evolving document instead of competing chat summaries.
-- **Visuals test understanding.** An image can expose an assumption the conversation missed. Agreement with its feeling does not automatically approve every pictured font, colour or layout.
-- **Craft follows the project.** Composition, type, motion and imagery develop a coherent character. A favourite style from another project remains contextual evidence.
-- **Interaction has an expressive repertoire.** When the brief calls for it, exploration connects material and spatial qualities to techniques such as deformation, image smearing, chromatic fringing and shader effects. Execution considers CSS/SVG, Canvas, WebGL and Three.js according to the intended behaviour. These are optional approaches, not installed dependencies.
-- **Review separates different kinds of claims.** A broken keyboard flow is a defect. A glow or asymmetrical composition is a design choice to evaluate in context. Automated warnings do not get to decide the project's aesthetic.
-- **Feedback can inform later work without becoming dogma.** Explicit reactions are recorded with their scope and reasons. Broader preferences remain proposals for the user to approve.
-
-The plugin is particularly developed for websites and app interfaces. It also routes documents, slides, visualizations and other visible artifacts, while relying on the host's appropriate tools for those formats. It contains no website template, prescribed component library or personal taste profile.
+This edition adapts ideas from [Interface Craft](https://github.com/Barncore/interface-craft/tree/48515d63ff468a34f5e6d6605b4879ae312b3c0d) for Codex. It keeps deep discovery available and lets a question, review or small fix go straight to the work. The [lineage notes](docs/lineage.md) explain the choices. For documents, slides, charts and images, the host's format tools handle production.
 
 ## Start using it
 
@@ -38,33 +33,25 @@ codex plugin add design-layer@design-layer
 
 See [installation and compatibility](docs/installation.md) for local setup, platform limits and the difference between a GitHub release and directory listing.
 
-Start with `$design-router` when the right workflow is unclear. For example:
+Start with `$design-router` or name a specialist. For example,
 
-> Use $design-router to help design this app. Read the existing project material, interview me about what it needs to achieve, and develop a visual direction before building.
+> Use $design-router to explain why this queue feels slow even though it loads instantly. Keep it read-only.
 
-Or invoke a focused skill:
+> Use $design-explore to show two genuinely different ways into this collection. Keep the photos and the captions. Recommend one.
 
-> Use $design-critique to explain why this screen feels crowded. Preserve the underlying visual identity and leave the files unchanged.
+> Use $design-execute to make the selected direction work on a phone, including long titles and the trip back from an item.
 
-> Use $design-explore to compare a few ways to make this reading experience more immersive without making navigation harder.
+## When you want to develop the brief together
 
-## The intent interview
+Ask for the [intent interview](skills/design-router/references/intent-interview.md). Deeper discovery can move from a real episode to competing interpretations to something you can react to. Depending on the question, that might be a visual, a working fragment or a short walkthrough. You can combine ideas, correct the premise or delegate the choice. Liking the atmosphere of a study leaves its incidental details open.
 
-For a new website or app direction, the normal shape is three rounds with roughly 3–7 focused questions per round:
-
-1. **Discover.** Learn about purpose, people, context, ambitions and distinctive details. Develop three provisional interpretations internally.
-2. **Refine the discovery.** Ask project-grounded questions that distinguish, challenge or deepen those interpretations. Allow a better direction to emerge instead of steering the user toward a premature favourite.
-3. **Make the interpretation visible.** Open with an image expressing the strongest current reading, or a focused comparison when useful. Use reactions to correct assumptions and resolve consequential choices.
-
-At the close, the user can start building, continue questioning, or see a revised or alternative image. The sequence adapts to existing context, scoped edits and requests to skip it. A user with an approved direction does not need to repeat discovery. If images are unavailable or unwanted, the agent uses a useful alternative representation.
-
-The [full interview guidance](skills/design-router/references/intent-interview.md) explains the process. The [creative philosophy](skills/design-router/references/creative-philosophy.md) explains what it is trying to preserve across different styles.
+An ongoing discovery brief keeps decisions, reasons and open questions separate. A quick lookup or one-off suggestion stays in conversation. No fixed interview length, image quota or extra reviewer is required.
 
 ## The eight skills
 
 | Skill | Use it for | Result |
 | --- | --- | --- |
-| `design-router` | Understanding the request and finding relevant context | A compact brief and the smallest suitable workflow |
+| `design-router` | Looking up a design question or finding the right skill | A direct answer or focused route into the work |
 | `design-explore` | Developing a direction or comparing controlled variants | Concrete alternatives and a reasoned recommendation |
 | `design-execute` | Building or materially refining a visible artifact | Implemented work with relevant states and verification |
 | `design-audit` | Checking correctness, accessibility and operating limits | Evidence-backed defects, contextual warnings and untested areas |
@@ -112,4 +99,4 @@ node --test tests/public-release.test.mjs
 
 Read the [lineage map](docs/lineage.md) for sources and adaptations, the [architecture](docs/architecture.md) for how the parts connect, and [NOTICE.md](NOTICE.md) for attribution. Contributions should preserve project-led judgment, honest evidence boundaries and the distinction between user intent and an agent's inference.
 
-Design Layer's own code and documentation are licensed under [Apache 2.0](LICENSE). Third-party material retains its stated licence and notices. This project is independent of the source projects and their authors.
+Design Layer's own code and documentation are licensed under [Apache 2.0](LICENSE). Third-party material retains its stated licence and notices. Source credits describe influence and do not imply endorsement.

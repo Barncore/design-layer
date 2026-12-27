@@ -1,11 +1,13 @@
 ---
 name: design-feedback
-description: Record explicit user feedback about a design option or artifact, rebuild a project-local overlay, and propose evidence-backed taste-model promotions. Use after the user selects, rejects, rates, or explains a design choice. Never infer feedback from silence or automatically overwrite global taste.
+description: Record explicit user feedback about a design option or artifact, rebuild a project-local overlay, and propose evidence-backed taste-model promotions. Use for authorised recording of a selection, rejection, rating or explanation. Never infer feedback from silence or automatically overwrite global taste.
 ---
 
 # Design Feedback
 
-Turn explicit reactions into inspectable evidence without converting one mood into constitutional law.
+Apply a correction to the current work at the scope the user gave it. Write an event only when recording is requested or already authorised for this project. A read-only review stays read-only.
+
+“I like the stillness in B but keep the colours from A” supports two scoped choices. It tells you nothing about a preference for either whole option. A selection alone leaves the alternatives unjudged. Preserve the artifact, conditions and any stated exceptions.
 
 ## Record an event
 
@@ -37,6 +39,6 @@ Resolve scripts relative to this `SKILL.md`. Promotion requires repeated, indepe
 
 - Append; do not rewrite history. Corrections are new events referencing the prior event.
 - Silence, continued work, or lack of complaint is not positive feedback.
-- A project choice defaults to project scope.
-- Preserve rejected options and reasons; negative evidence is often more diagnostic.
+- Keep a component or screen decision at artifact scope. A project-wide choice applies to that project. When uncertain, preserve the uncertainty.
+- Preserve explicitly rejected options and stated reasons; negative evidence is often more diagnostic.
 - Do not auto-promote. The user alone approves changes to global taste.

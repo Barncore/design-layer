@@ -53,7 +53,21 @@ The following is the project's orchestration and collaboration design, developed
 - Keep explicit feedback scoped to its context, with append-only corrections and reviewable broader proposals.
 - Preserve intentional expressive details when simplifying generated work.
 
-These choices aim to reduce premature convergence, generic styling and accumulated misunderstandings. They are design intentions, not experimentally established superiority claims. The three-round interview and question range are collaboration defaults, not a universal optimum.
+These choices aim to reduce premature convergence, generic styling and accumulated misunderstandings. They are design intentions, not experimentally established superiority claims. The three-round interview remains available for deeper discovery. The task determines the depth.
+
+## Interface Craft and the Codex fieldbook
+
+Version 0.6.0 draws on [Interface Craft 2.5.1](https://github.com/Barncore/interface-craft/tree/48515d63ff468a34f5e6d6605b4879ae312b3c0d). The two projects share ancestry. Its design dimensions largely restate the existing catalogue, so the original 86 entries remain the single source. The new material concentrates on using them.
+
+| Idea in Interface Craft | Choice here |
+| --- | --- |
+| Concrete stories, revealing follow-ups and divergent readings | Use episodes and tensions where they could change the outcome. A clear brief can go straight to work. |
+| Judge fit and distinctiveness separately | Compare the actual experiences and trade-offs. No numerical taste score or required reviewer. |
+| Reading boards and a full direction specification | Choose words, images or working fragments to expose the uncertainty. Keep confirmed relationships separate from incidental details. |
+| Page forms, imagery, typography, copy and animation vocabulary | Link the relevant craft decision to reference material. Allow unfamiliar forms and existing systems. |
+| Cold reading, realistic data and capture | Separate interpretation from correctness. Try to break the claim at the real entry point. State the coverage. |
+
+The Codex edition adds UX trade-offs, cross-disciplinary prompts and an optional random draw from the catalogue. It uses host capabilities and local files. It imports no hook, review loop, image bridge, automatic preference rule or new runtime dependency.
 
 ## Field guide integration
 

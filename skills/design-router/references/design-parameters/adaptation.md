@@ -50,6 +50,7 @@ These are domain-level references that informed the synthesis; they do not estab
 
 ## Implementation detail
 
+- [Stress the actual input and return path](../../../design-audit/references/stress-cases.md)
 - [Responsive implementation and visual verification](../../../design-execute/references/frontend-mechanics.md)
 - [Platform adaptation](../../../design-execute/references/native-platforms.md)
 

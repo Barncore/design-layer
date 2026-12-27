@@ -4,7 +4,7 @@ Use only dimensions that matter to the artifact.
 
 ## Product and communication
 
-- Is the artifact's single job apparent?
+- Can people recognise what they came for and tell which action matters now?
 - Does hierarchy match user priority rather than implementation structure?
 - Are labels, actions, states, and feedback specific and consistent?
 - Does the design handle absence, failure, waiting, success, and risk honestly?
@@ -13,8 +13,8 @@ Use only dimensions that matter to the artifact.
 
 - Does the form grow from the subject, product, and audience?
 - Is there a coherent system of type, color, spacing, surfaces, imagery, and motion?
-- Is the signature idea memorable and earned, or merely decorative?
-- Is expressive energy concentrated deliberately or sprayed everywhere?
+- What might someone remember afterwards? Does the work want to be remembered or to quietly get out of the way?
+- Where does the intensity change, and what does that do to the experience?
 
 ## Interaction and spatial logic
 

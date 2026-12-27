@@ -57,5 +57,23 @@ export function checkDesignParameters(root) {
     const entry = path.join(root, 'skills', lane, 'SKILL.md');
     assert.ok(localMarkdownLinks(entry).includes(guide), `Missing field-guide route from ${lane}`);
   }
+  // The host may expose only implicit entries. The router must lead to the others.
+  const skills = path.resolve(root, 'skills');
+  const router = path.join(skills, 'design-router', 'SKILL.md');
+  const direct = new Set(localMarkdownLinks(router));
+  const fieldbook = new Set(indexLinks);
+  for (const folder of fs.readdirSync(skills, {withFileTypes:true}).filter(d => d.isDirectory())) {
+    const entry = path.join(skills, folder.name, 'SKILL.md');
+    if (entry !== router) assert.ok(direct.has(entry), 'Missing specialist route: ' + folder.name);
+  }
+  for (const file of [
+    'design-router/references/ux-decisions.md',
+    'design-explore/references/forms.md', 'design-explore/references/visual-language.md',
+    'design-execute/references/interface-copy.md', 'design-execute/references/image-sets.md',
+    'design-audit/references/stress-cases.md'
+  ]) {
+    const target = path.join(skills, file);
+    assert.ok(fieldbook.has(target) && fs.existsSync(target), 'Missing fieldbook reference: ' + file);
+  }
   return {parameters:allIds.length, domains:domainFiles.length, sources:manifest.sourceIds.length};
 }

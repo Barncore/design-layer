@@ -1,6 +1,6 @@
 interface:
   display_name: "Design Router"
-  short_description: "Route visible-artifact work with taste context"
-  default_prompt: "Use $design-router to interpret and route this visible-artifact task."
+  short_description: "Find design ideas, references and UI/UX guidance"
+  default_prompt: "Use $design-router to find the design decisions that would make the biggest difference here."
 policy:
   allow_implicit_invocation: true

@@ -1,36 +1,20 @@
-# Frontend execution mechanics
+# Frontend mechanics
 
-## Ground the direction
+Work with the project's system, browser targets and available assets. For a new surface, settle the relationships that carry the idea into code. Which sizes should track each other? What stays aligned across components? Which area can change freely with content? Reuse tokens for shared decisions. A single optical correction can stay local.
 
-Name the real subject, audience, and page/screen job. Derive imagery, structure, labels, visual rhythm, and metaphors from that world. If the design could be relabelled for an unrelated startup without structural change, it is probably too generic.
+## When the layout changes
 
-## Plan before code
+- **Check the point where the arrangement loses meaning.** A rough measure in characters can be a useful starting width, but the actual headline decides where the line breaks. Try the fallback font as well as the loaded face. Test an intermediate width and a narrow parent in a wide page.
+- **Follow the space budget.** Which item has intrinsic size, which may wrap, which should stay reachable? A flexible track may need `minmax(0, 1fr)` or its child `min-inline-size: 0`. Allow a long identifier to wrap locally. Blanket clipping can hide focus rings and leave invisible controls reachable.
+- **Preserve comparisons.** Stacking a table into separate cards can put the numbers being compared screens apart. Consider a pinned label, a deliberate scroll region or a smaller choice of columns with full detail available. Test zoom and keyboard movement through that region.
+- **Treat overlays as part of the layout.** A sticky bar can hide a focused target. A keyboard can cover the only exit. A panel used alongside the work needs different focus and scroll behaviour from a blocking dialog. Check opening, dismissal, return focus and the first interaction underneath.
 
-Define a compact system:
+## When behaviour changes
 
-- palette roles and actual values
-- type roles and scale
-- spacing and layout logic
-- surfaces, borders, radii, and elevation
-- interaction and state language
-- one signature element
+Use real links for destinations and native controls for actions where they fit. Preserve browser actions, paste, visible labels, accessible names, focus, keyboard order and zoom. Hover can enrich a path that's already usable by touch and keyboard. Keep updates understandable without colour or movement alone.
 
-Review the plan against the brief and project system before implementing. Reuse existing tokens where possible rather than creating a rival mini-constitution in the CSS.
+For a form, carry values and error context through correction. For a changing collection, keep item identity independent of position. Check that pending and disabled states match the action the system will actually take. See [words and states](interface-copy.md).
 
-## Craft floor
+When speed matters, trace the operation under representative load before optimising. Compare input response with time to useful content. Watch for synchronous layout work in rapid handlers, a heavy visual layer competing with input, or media arriving late and shifting a target. Reserve space for assets, keep core actions usable while enhancements load and remeasure after the change. Protect focus, search and reading order if rendering only a window of a long list.
 
-- Use semantic HTML and native controls first.
-- Give every interactive element an accessible name and visible focus state.
-- Support keyboard flow, touch targets, hover capability detection, reduced motion, and zoom/text growth.
-- Design loading, empty, error, disabled, success, destructive, and long-content states where relevant.
-- Keep content concrete and user-facing. Controls use stable, direct verbs.
-- Specify transition properties; avoid `transition: all`.
-- Avoid ornamental numbers, pills, cards, gradients, icon tiles, or glow unless they encode the subject or approved language.
-- Use one icon family and match icon optical weight to adjacent type.
-- Keep nested corner radii visually concentric where nested rounded surfaces are intentional.
-
-## Visual verification
-
-Render the artifact at representative wide and narrow viewports. Inspect the actual pixels, not just the DOM. Exercise the primary flow and relevant states. When images or screenshots are part of the brief, verify cropping, focal point, contrast, and responsive behavior.
-
-This reference adapts mechanics from the pinned Anthropic, Jakub Krehel, Vercel Labs, and Impeccable sources listed in the plugin `NOTICE.md`.
+For visual review inspect the pixels as well as the structure. Check wide and narrow layouts, focus, touch alternatives, text growth, changing content and reduced effects where they matter. See [stress cases](../../design-audit/references/stress-cases.md).

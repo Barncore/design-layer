@@ -1,18 +1,25 @@
-# Design parameters: a working field guide
+# Interface fieldbook
 
-Use this repertoire when choosing or refining a visual or interaction direction, including when a brief implies qualities without naming a technique. It contains all 86 dimensions from the original field guide, organised into 12 domains. Read the domains relevant to the actual design decision; the entire catalogue need not be loaded for every task.
+Open the part that could change this decision. These are prompts for the designer. The user can describe their world without learning the vocabulary. The ranges are examples. A surprising combination outside them can be exactly right.
 
-## Turn the brief into choices
+## Start with a question
 
-Choose the dimensions that could materially express the subject, audience, intended experience and use. Combine their settings into a coherent direction and recommend it. For example, an intimate image sequence might connect subject distance, focal crop, reading measure and narrative pacing; a comparison workspace might connect density distribution, view switching and recovery. The brief can justify very different treatments within either kind of project.
+| What's unresolved? | Where to look |
+| --- | --- |
+| Polished, but this could belong to anyone | [Find another reading](creative-philosophy.md) or change [the form of the experience](../../design-explore/references/forms.md). What would the subject change if the colours were fixed? |
+| Everything looks equally important | Compare [figure and ground](design-parameters/composition.md), [gaps between groups](design-parameters/spacing.md) and [area of colour](design-parameters/colour.md). Try changing the surroundings of the focal point. |
+| It works, but takes too much effort | [Find, compare, act, recover](ux-decisions.md). Watch what someone has to remember between views. |
+| The idea needs a stronger visual voice | [Cross-disciplinary references](../../design-explore/references/visual-language.md), [type](design-parameters/typography.md) or [art direction across images](../../design-execute/references/image-sets.md). What repeats, and what gets to break the rhythm? |
+| Can the visitor shape the experience? | [Agency](design-parameters/interaction.md), [generative rules](design-parameters/generative.md) and [material response](../../design-explore/references/expressive-interaction.md). What would feel good to touch, reveal or steer? |
+| It feels slow, stiff or too busy | [Motion vocabulary](../../design-explore/references/motion-language.md), [gesture](../../design-execute/references/direct-manipulation.md) and [interaction mechanics](../../design-execute/references/interaction-craft.md). Distinguish waiting, lost contact and an overlong settle. |
+| A reaction like “sleeker” could mean several things | [Translate the reaction](../../design-execute/references/transformations.md) or [compare one axis](../../design-explore/references/variant-protocol.md). |
+| The mockup worked. The product doesn't | [Preserve the concept](../../design-execute/references/concept-fidelity.md), check [words and states](../../design-execute/references/interface-copy.md) or [try awkward data and interruptions](../../design-audit/references/stress-cases.md). |
 
-The ranges are starting points, not binary choices, universal defaults or a checklist to maximise. Explore combinations beyond the examples. Keep the accepted creative ambition intact: delight, atmosphere, tension and play can be reasons for a choice. Existing project decisions and explicit instructions remain authoritative.
+## Draw two prompts
 
-Make these judgments yourself from project context. Ask the user about a consequential gap in intent, or show a focused comparison when it helps them react; do not turn the catalogue into a parameter survey. In the existing brief or rationale, carry only the consequential choices, their project-specific reasons and unresolved uncertainty. No separate 86-row decision ledger is required.
+For a fresh association, [Design Explore](../../design-explore/SKILL.md) can [draw two entries](../../design-explore/scripts/draw.mjs) from different domains. Pair one with a project fact and see where it leads. The alternatives in each entry stay open. A focused lookup can go straight to the relevant domain.
 
-During implementation or critique, revisit the selected relationships in real content, states and viewports. If the result does not serve the intended experience, adjust the relevant dimensions together rather than adding unrelated effects. Requirements such as readable contrast and usable input remain separate from subjective preferences.
-
-## Find the relevant dimensions
+## Browse the 86 dimensions
 
 ### [Composition & tension](design-parameters/composition.md) · 9 dimensions
 

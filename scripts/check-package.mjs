@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), 'utf8'));
 const portable = read('plugin.json');
 const compatibility = read('.codex-plugin/plugin.json');
-for (const field of ['name', 'version', 'license']) assert.equal(portable[field], compatibility[field], field);
+for (const field of ['name', 'version', 'license', 'description']) assert.equal(portable[field], compatibility[field], field);
 assert.equal(portable.name, 'design-layer');
 assert.equal(portable.license, 'Apache-2.0');
 const marketplace = read('.agents/plugins/marketplace.json');
@@ -51,11 +51,16 @@ for (const file of files(root).filter(file => file.endsWith('.md'))) {
     const resolved = path.resolve(path.dirname(file),local);
     assert.ok(resolved === root || resolved.startsWith(root + path.sep), `Link escapes package: ${target}`);
     assert.ok(fs.existsSync(resolved), `Missing link in ${path.relative(root,file)}: ${target}`);
+    if (local.endsWith('design-parameters/sources.md') && target.includes('#')) {
+      const anchor = target.split('#')[1];
+      assert.ok(fs.readFileSync(resolved, 'utf8').includes('<a id="' + anchor + '"></a>'),
+        'Unknown source anchor: ' + target);
+    }
     links++;
   }
 }
 assert.ok(fs.existsSync(path.join(root,'LICENSE')));
 assert.ok(fs.existsSync(path.join(root,'NOTICE.md')));
 const fieldGuide = checkDesignParameters(root);
-console.log(`Field guide OK: ${fieldGuide.parameters} parameters, ${fieldGuide.domains} domains, ${fieldGuide.sources} sources, routed from four skills.`);
+console.log(`Field guide OK: ${fieldGuide.parameters} parameters, ${fieldGuide.domains} domains, ${fieldGuide.sources} sources, four direct guide routes and all specialists linked.`);
 console.log(`Package OK: ${actual.length} skills, ${links} local links, neutral preferences, matching manifests and pinned engine hashes.`);

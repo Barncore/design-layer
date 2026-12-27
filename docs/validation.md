@@ -43,9 +43,17 @@ The 0.5.0 integration received an independent planning pass on three synthetic b
 
 The structural check separately verifies all 86 parameters and 44 sources. The planning cases do not exercise every dimension or establish rendered quality, accessibility, learning outcomes or general creative improvement.
 
+## Fieldbook checks in 0.6.0
+
+Regression cases disconnect a specialist and a fieldbook page, exercise the optional draw and exact replay, check that the feedback overlay carries the context of a choice, and challenge the detector adapter with an advisory flag on a protected rule.
+
+Fresh readers used the router explicitly for a short text-only brief about a collection of field recordings. The original and early revised answers converged on a single featured recording and a comparison of endings, despite reading different references. A later response also used the transcripts as a conversation across places. This was an iterative development check on one brief. It cannot establish that the prompt changes caused greater variety, or that a reader will use the optional draw.
+
+In a separate implementation trial a reader used a development version of the fieldbook to build a local single-file queue with synthetic data. The result used silhouettes of the actual items as the load summary. A headless Edge pass at 1280, 375 and 320 CSS pixels exercised incompatible groups, held items, selection, revision, simulated start, reload and reset. The interactions passed. Visual inspection still found two “Clear load” controls in one wide state. A working path can conceal redundant UI. An emulated viewport does not establish behaviour on a physical phone, and neither test measures visitor preferences, accessibility conformance or general creative quality.
+
 ## Limits that remain
 
-- The three-round interview is a collaboration default, not an experimentally optimized question count.
+- The deeper interview is optional. There is no experimentally established question count or ideal amount of exploration.
 - There is no controlled evidence yet that the plugin consistently outperforms an unassisted model across varied briefs.
 - Detailed guidance and tool trials concentrate on web UI. Broader artifact routing does not imply equally tested coverage for every medium.
 - Source checks, screenshots and browser interaction establish different things. Each audit should state its actual evidence.
